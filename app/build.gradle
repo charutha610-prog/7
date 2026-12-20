@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.example.vcam'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.example.vcam'
+        minSdk 26
+        targetSdk 28
+        versionCode 3
+        versionName '1.1'
+    }
+}
